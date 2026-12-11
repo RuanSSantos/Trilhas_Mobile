@@ -1,0 +1,9 @@
+export 'dados_ficticios.dart';
+export 'interface/menu_terminal.dart';
+export 'models/movimentacao.dart';
+export 'models/resumo_financeiro.dart';
+export 'models/tipo_movimentacao.dart';
+export 'services/gerenciador_financeiro.dart';
+export 'services/validacao_exception.dart';
+export 'utils/formatador.dart';
+export 'utils/validador.dart';
